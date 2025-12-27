@@ -1,5 +1,5 @@
-import { redirect } from 'next/navigation';
+import SplashPage from './(public)/splash/page';
 
 export default function Home() {
-  redirect('/splash');
+  return <SplashPage />;
 }
